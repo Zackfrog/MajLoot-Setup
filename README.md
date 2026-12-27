@@ -7,7 +7,13 @@
 </p>
 
 <p align="center">
-  <strong>Windows 10 / 11</strong> &nbsp;·&nbsp; Онлайн-установщик &nbsp;·&nbsp; Вход через Discord<br>
+  Загрузка зависла на <strong>0 МБ</strong>? Закрой обычный установщик и скачай полный пакет.<br><br>
+  <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/download/setup-2.3.1.2/MajLoot.Setup.Full.exe"><img src="media/full.png" width="390" alt="Скачать полный установщик MajLoot"></a><br>
+  <sub>10,8 МБ · MajLoot v2.3.1 уже внутри · Для проверки доступа нужен интернет</sub>
+</p>
+
+<p align="center">
+  <strong>Windows 10 / 11</strong> &nbsp;·&nbsp; Вход через Discord<br>
   <a href="#установка">Как установить</a> &nbsp;·&nbsp; <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/latest">Последний выпуск и SHA-256</a>
 </p>
 
@@ -26,9 +32,9 @@
 
 ## Установка
 
-1. Закрой MajLoot, если он открыт. [Скачай установщик](https://github.com/Zackfrog/MajLoot-Setup/releases/latest/download/MajLoot.Setup.exe) и запусти **MajLoot.Setup.exe**.
+1. Закрой MajLoot и запусти скачанный файл **MajLoot.Setup.exe** или **MajLoot.Setup.Full.exe**.
 2. Войди через Discord в браузере. Если появилась заявка, дождись одобрения владельца и нажми **Проверить**.
-3. Выбери папку и нажми **Установить**. Программа скачает последнюю версию, проверит подпись пакета и добавит MajLoot в меню «Пуск».
+3. Выбери папку и нажми **Установить**. Программа проверит подпись пакета и добавит MajLoot в меню «Пуск».
 
 > **Уже пользуешься MajLoot?** Выбери прежнюю папку с файлом `state.json`, чтобы сохранить черновики, настройки и ссылки на снимки.
 
@@ -39,6 +45,6 @@
 
 Если загрузка прервалась, проверь соединение и повтори попытку. При ошибке проверки пакета загляни в журнал защиты Windows.
 
-В разделе Releases выбирай **MajLoot.Setup.exe**. В архивах Source code находятся только материалы этой страницы.
+В разделе Releases выбирай один из двух файлов **.exe**. В архивах Source code находятся только материалы этой страницы.
 
 </details>
