@@ -1,29 +1,44 @@
-<div align="center">
+<p align="center">
+  <img src="media/majloot.png" width="100%" alt="MajLoot by 200 — учёт лута и отчёты для Discord в Majestic RP">
+</p>
 
-# MajLoot by 200
+<p align="center">
+  <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/latest/download/MajLoot.Setup.exe"><img src="media/download.png" width="390" alt="Скачать MajLoot Setup для Windows"></a>
+</p>
 
-Учёт лута и подготовка отчётов для Discord в Majestic RP
+<p align="center">
+  <strong>Windows 10 / 11</strong> &nbsp;·&nbsp; Онлайн-установщик &nbsp;·&nbsp; Вход через Discord<br>
+  <a href="#установка">Как установить</a> &nbsp;·&nbsp; <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/latest">Последний выпуск и SHA-256</a>
+</p>
 
-## [⬇ Скачать MajLoot Setup.exe для Windows](https://github.com/Zackfrog/MajLoot-Setup/releases/latest/download/MajLoot.Setup.exe)
+## От скриншота до отчёта
 
-Windows 10 / 11 · .NET Framework 4.8 · Интернет · Discord
+Вставь снимок инвентаря через **Ctrl + V**, проверь распознанные предметы и укажи цены. MajLoot посчитает стоимость лута и подготовит сообщение для Discord.
 
-</div>
+[![Каталог MajLoot с отмеченными предметами, ценами и итогом отчёта](media/catalog.png)](media/catalog.png)
+
+<p align="center">
+  <a href="media/collage.png"><img src="media/collage.png" width="49%" alt="Настройки коллажа и предпросмотр снимков"></a>
+  <a href="media/discord.png"><img src="media/discord.png" width="49%" alt="Настройки текста и предпросмотр сообщения в Discord"></a>
+</p>
+
+<p align="center"><em>Слева — оформление коллажа, справа — текст для Discord. Нажми на снимок, чтобы увеличить.</em></p>
 
 ## Установка
 
-1. Закройте MajLoot, если он открыт. Скачайте и запустите **MajLoot.Setup.exe** по ссылке выше.
-2. Войдите через Discord в браузере. Если вы впервые пользуетесь MajLoot, дождитесь одобрения владельца и нажмите **Проверить**.
-3. Выберите папку и нажмите **Установить**. Установщик скачает актуальную версию, проверит подпись пакета и добавит приложение в меню «Пуск».
+1. Закрой MajLoot, если он открыт. [Скачай установщик](https://github.com/Zackfrog/MajLoot-Setup/releases/latest/download/MajLoot.Setup.exe) и запусти **MajLoot.Setup.exe**.
+2. Войди через Discord в браузере. Если появилась заявка, дождись одобрения владельца и нажми **Проверить**.
+3. Выбери папку и нажми **Установить**. Программа скачает последнюю версию, проверит подпись пакета и добавит MajLoot в меню «Пуск».
 
-**Уже пользуетесь MajLoot?** Выберите прежнюю папку с файлом `state.json`, чтобы сохранить черновики, настройки и ссылки на снимки. Удалять эту папку не нужно.
+> **Уже пользуешься MajLoot?** Выбери прежнюю папку с файлом `state.json`, чтобы сохранить черновики, настройки и ссылки на снимки.
 
-## Обновления
+<details>
+<summary><strong>Обновления и требования</strong></summary>
 
-Начиная с v2.3.0 приложение предлагает обновления при входе. Если ваша версия ниже минимальной, для продолжения работы потребуется обновиться.
+Для работы нужны интернет, Discord и .NET Framework 4.8. С версии 2.3.0 MajLoot проверяет обновления при входе. Если версия ниже минимальной, для продолжения работы потребуется обновиться.
 
-Если загрузка прервалась, проверьте соединение и повторите попытку. При ошибке проверки пакета проверьте журнал защиты Windows.
+Если загрузка прервалась, проверь соединение и повтори попытку. При ошибке проверки пакета загляни в журнал защиты Windows.
 
-[История выпусков и контрольная сумма установщика](https://github.com/Zackfrog/MajLoot-Setup/releases/latest)
+В разделе Releases выбирай **MajLoot.Setup.exe**. В архивах Source code находятся только материалы этой страницы.
 
-В разделе Releases выбирайте файл **MajLoot.Setup.exe**. Архивы Source code содержат только материалы этой страницы.
+</details>
