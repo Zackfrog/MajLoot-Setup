@@ -8,7 +8,7 @@
 
 <p align="center">
   Загрузка зависла на <strong>0 МБ</strong>? Закрой обычный установщик и скачай полный пакет.<br><br>
-  <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/download/setup-2.3.1.2/MajLoot.Setup.Full.exe"><img src="media/full.png" width="390" alt="Скачать полный установщик MajLoot"></a><br>
+  <a href="https://github.com/Zackfrog/MajLoot-Setup/releases/latest/download/MajLoot.Setup.Full.exe"><img src="media/full.png" width="390" alt="Скачать полный установщик MajLoot"></a><br>
   <sub>10,8 МБ · MajLoot v2.3.1 уже внутри · Для проверки доступа нужен интернет</sub>
 </p>
 
@@ -37,6 +37,12 @@
 3. Выбери папку и нажми **Установить**. Программа проверит подпись пакета и добавит MajLoot в меню «Пуск».
 
 > **Уже пользуешься MajLoot?** Выбери прежнюю папку с файлом `state.json`, чтобы сохранить черновики, настройки и ссылки на снимки.
+
+## Если установка прервалась
+
+В обоих установщиках версии **2.3.1.3** есть кнопка **Скопировать диагностику**. При ошибке нажми её и отправь текст владельцу MajLoot. Так будет видно, на каком этапе остановилась установка. Отчёт не отправляется автоматически.
+
+Если кнопки нет, скачай установщик заново. [Расшифровка групп ошибок](https://github.com/Zackfrog/MajLoot-Setup/releases/tag/setup-2.3.1.3)
 
 <details>
 <summary><strong>Обновления и требования</strong></summary>
